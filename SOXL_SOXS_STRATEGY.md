@@ -5,9 +5,9 @@
 - **SOXS**: Direxion 3x Bear Semiconductor ETF
 - These are inverse pairs — one gains when the other drops
 
-## Account
-- Use the agentic-allowed cash account only (see config/risk_config.json)
-- NEVER trade on the margin account
+## Execution
+- Manual trades only — no brokerage API integration
+- Alerts identify signals; user decides when to act
 
 ## Signal Framework
 
