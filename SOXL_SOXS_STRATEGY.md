@@ -6,8 +6,8 @@
 - These are inverse pairs — one gains when the other drops
 
 ## Account
-- account_number: 472701473 (cash, agentic)
-- NEVER trade on the margin account ending in 8806
+- Use the agentic-allowed cash account only (see config/risk_config.json)
+- NEVER trade on the margin account
 
 ## Signal Framework
 
